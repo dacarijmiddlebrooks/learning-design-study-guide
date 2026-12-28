@@ -1,2 +1,5 @@
-# learning-design-study-guide
-An HTML study guide designed and built by Dacari Middlebrooks: story frameworks, beat cards, and interview preparation in a single self contained page.
+# Learning Design Study Guide
+
+A single page HTML study guide I designed and built myself. It holds story frameworks, beat cards, and preparation material in one place, built to be studied from a phone or a laptop.
+
+Open index.html in a browser to read it.
